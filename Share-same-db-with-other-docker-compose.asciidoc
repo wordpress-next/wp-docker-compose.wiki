@@ -31,7 +31,7 @@ services:
    wordpress:
      networks:
        - default
-       - wp-docker-compose_wordpress-net 
+       - wp-docker-compose_wordpress-net
      build: ./docker
      ports:
        - "${WP_PORT}:80"
@@ -48,4 +48,21 @@ services:
 networks:
   wp-docker-compose_wordpress-net:
     external: true
+```
+
+==== What Need changes?
+
+===== Add a networks
+```
+networks:
+  wp-docker-compose_wordpress-net:
+    external: true
+```
+
+===== Add a networks
+```
+   wordpress:
+     networks:
+       - default
+       - wp-docker-compose_wordpress-net
 ```
