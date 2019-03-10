@@ -1,1 +1,7 @@
-Welcome to the wp-docker-compose wiki!
+:toc:
+:toc-placement!:
+toc::[]
+
+= Tips
+
+== How to share same db with other docker-compose
