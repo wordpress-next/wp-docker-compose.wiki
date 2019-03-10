@@ -4,3 +4,12 @@ toc::[]
 
 = What is it?
 How to share db with different docker-compose files?
+
+== Check this docker-compose.yml
+https://github.com/wordpress-next/wp-docker-compose/blob/master/docker-compose.yml
+
+== Add a network
+```
+networks:
+  wordpress-net:
+```
