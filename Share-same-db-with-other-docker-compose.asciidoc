@@ -23,3 +23,7 @@ networks:
        - default
        - wordpress-net 
 ```
+
+=== A sample in other docker-compose.yml to share this db service
+```
+```
