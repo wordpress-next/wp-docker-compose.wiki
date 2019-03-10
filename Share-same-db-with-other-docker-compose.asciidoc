@@ -52,14 +52,14 @@ networks:
 
 ==== What Need changes?
 
-===== Add a networks
+===== Add a network
 ```
 networks:
   wp-docker-compose_wordpress-net:
     external: true
 ```
 
-===== Add a networks
+===== set network to wordpress services
 ```
    wordpress:
      networks:
