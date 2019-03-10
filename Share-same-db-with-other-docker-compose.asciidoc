@@ -8,8 +8,18 @@ How to share db with different docker-compose files?
 == Check this docker-compose.yml
 https://github.com/wordpress-next/wp-docker-compose/blob/master/docker-compose.yml
 
-== Add a network
+== How
+
+=== Add a network
 ```
 networks:
   wordpress-net:
+```
+
+=== Change db service
+```
+   db:
+     networks:
+       - default
+       - wordpress-net 
 ```
