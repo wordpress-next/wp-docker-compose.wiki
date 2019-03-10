@@ -2,6 +2,7 @@
 :toc-placement!:
 toc::[]
 
-= Tips
+= Docker Compose for wordpress.
 
+= Tips
 == How to share same db with other docker-compose
