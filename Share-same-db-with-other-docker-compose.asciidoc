@@ -50,7 +50,7 @@ networks:
     external: true
 ```
 
-==== What Need changes?
+==== What are changes?
 
 ===== Add a network
 ```
