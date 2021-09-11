@@ -6,3 +6,4 @@ toc::[]
 
 = Tips
 == How to share same db with other docker-compose
+* https://github.com/wordpress-next/wp-docker-compose/wiki/Share-same-db-with-other-docker-compose
